@@ -8,9 +8,9 @@ Entry for the [Worst Superpower](https://make.fun/bounty/u-suroto-worst-superpow
 
 ## The entry
 
-> I can dry anything instantly, but only while rain is still falling on it — so it is soaking wet again the moment I let go.
+> I can dry my umbrella instantly, but only while rain is still falling on it — so it is dripping wet again before I can fold it.
 
-The power only works while the very thing that undoes it is still happening: dry something mid-downpour and it is soaked again the second you stop.
+The power only works while the very thing that undoes it is still happening: dry my umbrella mid-downpour and it is dripping wet again before I can fold it.
 
 ## How it works
 
